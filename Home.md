@@ -39,26 +39,38 @@ Web Filtering:
 Reverse Proxy Load Balancer:
 * [Nginx](https://www.nginx.com/)
 
-VPN
+VPN:
 * [OpenVPN](https://openvpn.net/)
 * [SoftEther](https://www.softether.org/)
 * [Freelan](https://www.freelan.org/)
 
-Asset Management
+Asset Management:
 * [Open-AudIT](https://www.open-audit.org/)
 * [Snipe-IT](https://snipeitapp.com/)
 * [Kuwaiba](https://www.kuwaiba.org/)
 
-Key Management
+Key Management:
 * [Vault by HashiCorp](https://www.vaultproject.io/)
 * [StrongKey](https://www.strongkey.com/)
 
-Change Management
+Change Management:
 * [iTop](https://www.itophub.io/)
 
-Network Access Control
+Network Access Control:
 * [PacketFence](https://www.packetfence.org/)
 * [openNAC](https://www.opencloudfactory.com/opennac-enterprise/)
+
+Encryption At Rest:
+* [VeraCrypt](https://www.veracrypt.fr/en/Home.html)
+
+Host IDS:
+* [OSSEC](https://www.ossec.net/)
+* [Wazuh](https://wazuh.com/)
+
+Identity and Access Management:
+[OpenIAM](https://www.openiam.com/)
+OpenIDM
+Keycloak
 
 
 
